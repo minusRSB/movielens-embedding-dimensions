@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+data/
+ml-latest-small/
+ml-latest-small.zip
+*.csv
+*.pt
+*.pth
+.DS_Store
+Thumbs.db
